@@ -52,5 +52,5 @@
 </p>
 
 <div align="center">
-  <a href="https://github.com/WaliyaSiddiqui?tab=repositories"><code>[ SYS ] data · ml · ai  //  repos →</code></a>
+  <a href="https://github.com/WaliyaSiddiqui?tab=repositories"><code>Enter the Archive</code></a>
 </div>
