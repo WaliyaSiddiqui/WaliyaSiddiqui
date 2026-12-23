@@ -1,31 +1,34 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3776AB,100:00C896&height=120&section=header&text=💫Waliya%20Siddiqui👋&fontSize=38&fontColor=fff&animation=fadeIn" />
+  <img width="100%" src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=700&size=29&pause=2500&color=FFD60A&background=0B0420&center=true&vCenter=true&width=900&height=74&lines=Waliya+Siddiqui" alt="Waliya Siddiqui" /><br/>
+  <img width="100%" src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=500&size=15&pause=1400&color=00D4FF&background=0B0420&center=true&vCenter=true&width=900&height=46&lines=Data+Science+%7C+Machine+Learning+%7C+AI;Dark+Systems+%26+Applied+Models" alt="Role" /><br/>
+  <img width="100%" height="2" src="https://img.shields.io/badge/--7B2CBF?style=flat" alt="" />
 </div>
+
 
 # 💻 Tech Stack:
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+![Python](https://img.shields.io/badge/Python-00D4FF?style=for-the-badge&logo=python&logoColor=0B0420)
+![C++](https://img.shields.io/badge/C%2B%2B-7B2CBF?style=for-the-badge&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E60026?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-00D4FF?style=for-the-badge&logo=css3&logoColor=0B0420)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFD60A?style=for-the-badge&logo=javascript&logoColor=0B0420)
+![PHP](https://img.shields.io/badge/PHP-7B2CBF?style=for-the-badge&logo=php&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-0B0420?style=for-the-badge&logo=latex&logoColor=00D4FF)
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-0B0420?style=for-the-badge&logo=numpy&logoColor=00D4FF)
+![Pandas](https://img.shields.io/badge/Pandas-7B2CBF?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-00D4FF?style=for-the-badge&logo=plotly&logoColor=0B0420)
+![SciPy](https://img.shields.io/badge/SciPy-FFD60A?style=for-the-badge&logo=scipy&logoColor=0B0420)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-E60026?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FFD60A?style=for-the-badge&logo=tensorflow&logoColor=0B0420)
+![Keras](https://img.shields.io/badge/Keras-E60026?style=for-the-badge&logo=keras&logoColor=white)
 
 # 📊 Top Languages:
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=WaliyaSiddiqui&theme=dark&hide_border=false&layout=compact)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=WaliyaSiddiqui&theme=dark&hide_border=false&border_color=00D4FF&bg_color=0B0420&title_color=FFD60A&text_color=FFFFFF&layout=compact)
 
 ## 📈 Activity Graph
 
-![Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=github-compact)
+![Graph](https://github-readme-activity-graph.vercel.app/graph?username=WaliyaSiddiqui&bg_color=0B0420&color=00D4FF&line=7B2CBF&point=FFD60A&area=true&hide_border=false)
 
 <!-- Snake Game Repo View -->
 <div align="center">
@@ -33,17 +36,22 @@
 </div>
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&limit=5&theme=dark&combine_all_yearly_contributions=true)
+![](https://github-contributor-stats.vercel.app/api?username=WaliyaSiddiqui&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=YOUR_GITHUB_USERNAME&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://visitcount.itsvg.in/api?id=WaliyaSiddiqui&icon=0&color=0)](https://visitcount.itsvg.in)
 
 ## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:siddiquiwaliya2004@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE) 
+[![email](https://img.shields.io/badge/Email-E60026?style=for-the-badge&logo=gmail&logoColor=white)](mailto:siddiquiwaliya2004@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-00D4FF?style=for-the-badge&logo=linkedin&logoColor=0B0420)](https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE) 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Data+%7C+ML+%7C+AI;Building+things+that+work;&center=true&width=380&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&lines=Data+%7C+ML+%7C+AI;Building+things+that+work;&color=FFD60A&center=true&width=380&height=45">
 </p>
+
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Ask%20me%20about-Data%20Science-7B2CBF?style=flat-square&logo=python&logoColor=FFD60A" />
+</div>
