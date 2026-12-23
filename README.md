@@ -51,7 +51,6 @@
   <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&lines=Data+%7C+ML+%7C+AI;Building+things+that+work;&color=FFD60A&center=true&width=380&height=45">
 </p>
 
-
 <div align="center">
-  <img src="https://img.shields.io/badge/Ask%20me%20about-Data%20Science-7B2CBF?style=flat-square&logo=python&logoColor=FFD60A" />
+  <a href="https://github.com/WaliyaSiddiqui?tab=repositories"><code>[ SYS ] data · ml · ai  //  repos →</code></a>
 </div>
