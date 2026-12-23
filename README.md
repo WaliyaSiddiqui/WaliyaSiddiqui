@@ -30,8 +30,7 @@
 
 ## 🌐 Socials:
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:siddiquiwaliya2004@gmail.com) 
-  ## 💰 You can help me by Donating
-  ![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)
+
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?lines=Data+%7C+ML+%7C+AI;Building+things+that+work;&center=true&width=380&height=45">
