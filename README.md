@@ -27,7 +27,6 @@
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=WaliyaSiddiqui&theme=dark&hide_border=false&border_color=00D4FF&bg_color=0B0420&title_color=FFD60A&text_color=FFFFFF&layout=compact)
 
 ## 📈 Activity Graph
-
 ![Graph](https://github-readme-activity-graph.vercel.app/graph?username=WaliyaSiddiqui&bg_color=0B0420&color=00D4FF&line=7B2CBF&point=FFD60A&area=true&hide_border=false)
 
 <!-- Snake Game Repo View -->
@@ -39,8 +38,10 @@
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=WaliyaSiddiqui&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
+* [`Credit-card-portfolio-analytics`](https://github.com/WaliyaSiddiqui/credit-card-portfolio-analytics)
+* [`Zomato_data`](https://github.com/WaliyaSiddiqui/Zomato_data)
+* [`Analyst-AI`](https://github.com/WaliyaSiddiqui/Analyst-AI)
+* [`Market-Basket-Analysis-in-Retail-Unsupervised-Learning-Methods-for-Association-Rule-Mining-`](https://github.com/WaliyaSiddiqui/-Market-Basket-Analysis-in-Retail-Unsupervised-Learning-Methods-for-Association-Rule-Mining-)
 ---
 [![](https://visitcount.itsvg.in/api?id=WaliyaSiddiqui&icon=0&color=0)](https://visitcount.itsvg.in)
 
